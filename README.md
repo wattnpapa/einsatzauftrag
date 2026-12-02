@@ -1,5 +1,7 @@
 # einsatzauftrag
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-wattnpapa-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/wattnpapa)
+
 Füllt den Einsatzauftrag nach dem Vordruck „Fb Fü 3“ des THW mit jsPDF als PDF aus. Das Formular selbst, also Kopf mit blauem Balken, die Abschnitte 1 bis 5 mit gelber Kopfzeile, Linien und Beschriftung, zeichnet die Bibliothek als Vektorgrafik auf DIN A4 hoch, mit den Seitenrändern nach DIN 5008 (links 25 mm, rechts 20 mm). Eine Word-Vorlage braucht sie nicht. Die Maße sind an einem Bild des Word-Formulars abgenommen.
 
 Die Zeilen wachsen mit ihrem Text. Ohne feste Schriftgröße probiert der Satz 10, 9,5, 9, 8,5 und 8 pt und rückt die Abschnitte enger zusammen, bis der Auftrag auf eine Seite passt. Reicht auch das nicht, nimmt er die größte Schrift, die mit der geringsten Seitenzahl auskommt, und setzt auf der nächsten Seite fort: mit dem Kopf, der Kopfzeile des Abschnitts mit „(Fortsetzung)“ und am Fuß jeder Seite lfd. Nr. und „Seite x von y“. Lange Texte werden dabei zeilenweise geteilt, nichts wird abgeschnitten. Zeichen, die die PDF-Standardschrift nicht kennt, werden ersetzt („→“ wird „->“), sonst würde jsPDF die ganze Zeile falsch setzen.
