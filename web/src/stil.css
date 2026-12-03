@@ -512,6 +512,15 @@ footer.seite {
   text-transform: uppercase; color: var(--text-2);
 }
 .fuss-marke { margin: 0; }
+/* Badge ohne Fremdbild: kein Abruf bei Dritten, Farben der Marke bleiben in allen Anzeigemodi gleich */
+.fuss-gruppe a.kaffee {
+  gap: 0; padding: 0; min-height: calc(var(--ziel-basis) + var(--ziel)); text-decoration: none;
+  font-family: var(--schrift-daten); font-size: var(--t-xs); font-weight: 700; letter-spacing: 0.04em;
+  border: 2px solid #111318; border-radius: 0; color: #111318; background: #ffdd00;
+}
+.kaffee-marke { padding-left: 0.7em; font-size: 1.35em; line-height: 1; }
+.kaffee-text { padding: 0 0.9em 0 0.5em; }
+@media (hover: hover) { .fuss-gruppe a.kaffee:hover { color: #111318; background: #ffe94d; } }
 
 /* ---- Feld-Modus: hoher Kontrast, 48-px-Ziele --------------------- */
 .feld-modus {
